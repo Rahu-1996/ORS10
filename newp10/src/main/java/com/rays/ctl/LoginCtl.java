@@ -60,6 +60,8 @@ public class LoginCtl extends BaseCtl<UserForm, UserDTO, UserServiceInt> {
 		session.invalidate();
 		// res.setSuccess(true);
 		res.addMessage("Logout Successfully");
+		
+		System.out.println("logout succesfully");
 		// res.addResult("roleList", list);
 		System.out.println("Dipanshu Patidar logout");
 		return res;
